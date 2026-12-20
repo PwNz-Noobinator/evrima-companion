@@ -3,7 +3,7 @@
 This package is the temporary public bootstrap for Evrima Companion.
 
 > [!IMPORTANT]
-> **v0.9.20.40 is not the current Stable Companion.** After the first launch, go to **Updates → Check for updates** and install the newest Stable version before testing. Current Stable: **v0.9.20.64**.
+> **v0.9.20.40 is not the current Stable Companion.** After the first launch, go to **Updates → Check for updates** and install the newest Stable version before testing. Current Stable: **v0.9.20.65**.
 
 ## Install
 
@@ -25,13 +25,14 @@ Current Stable builds include:
 - Official and Unofficial Evrima server browser.
 - Saved dinosaur profiles.
 - Dinosaur Guide with quick-reference diet, growth and species information plus offline reference data.
-- Live desktop Gateway map and waypoints.
+- Live desktop Gateway map and waypoints, plus a separate offline survey map.
 - Survival Vitals HUD for Health, Growth, Food and Water.
 - Prime Tracker with zone progress and growth ETA.
 - Persistent Dinosaur Life Memory, active playtime, life history and last-known state/location recovery.
 - Party location, selected vitals and shared-pin support.
 - Optional Companion accounts with persistent sign-in, recovery words and account management.
 - Online Friends with friend requests, blocking, online presence, Invisible Mode and privacy-controlled server/dinosaur sharing.
+- Messages with direct/group conversations and available shared channels (subject to account access).
 - Beta programme applications, username reporting and private privacy enquiries.
 - Phone/tablet Second Screen with Map, Dinosaur and Party views over the local network.
 - Built-in private bug reports and reply threads.
@@ -43,9 +44,26 @@ Current Stable builds include:
 
 OCR is currently disabled in Stable because current map/location and Prime functionality uses the working non-OCR live location path.
 
-## Current Stable — v0.9.20.64
+## Current Stable — v0.9.20.65
 
-**v0.9.20.64 is available through Companion's built-in Stable update channel.**
+**v0.9.20.65 is available through Companion's built-in Stable update channel.**
+
+This release updates Companion for The Isle: Evrima **0.22.198**, adds the Messages interface and makes background refreshes more efficient.
+
+- Added **Baryonyx** to the playable roster and Dinosaur Guide. Unverified species statistics are shown as unknown.
+- Updated Prime Tracker's guidance for adulthood at 75% growth, full growth at 100%, entombing, the fourth Prime mutation and post-growth aging. Aging guidance is an estimate, not a live age or Prime-status measurement.
+- Added the separate offline **0.22.198 survey map** under **Map & overlays**. It provides measured terrain and reference layers; roads, buildings and some landmarks remain incomplete. The existing live map remains available.
+- Added a **Messages** page with direct and group conversations, available shared chat channels, replies, edits, reactions, typing indicators, read receipts and message reporting. Messaging requires sign-in and is subject to service availability and account eligibility.
+- Improved conversation reopening with protected local direct/group history, faster local reaction feedback and background synchronisation. The chat service remains authoritative.
+- Reduced unnecessary background network requests for account, Friends, update, announcement and bug-report refreshes while retaining automatic updates and privacy controls.
+
+**Prime Tracker notice:** Migration, mass migration and patrol tracking may still be inaccurate until matching Vulnona zone data is available. Live location tracking, Survival Vitals and growth estimates remain subject to the existing local-data limitations.
+
+Approved Beta testers can receive eligible private updates. The existing Friends, Party and map-sharing features remain available.
+
+### Previous release — v0.9.20.64
+
+v0.9.20.64 introduced the following account and stability improvements, retained in v0.9.20.65.
 
 This release brings together the compatibility improvements and stability fixes from the recent development builds.
 
@@ -61,13 +79,13 @@ This release brings together the compatibility improvements and stability fixes 
 
 Approved Beta testers can receive eligible account-targeted update offers. Stable and Beta installations continue to use the same Friends, Party and map-sharing features.
 
-### Previous release — v0.9.20.63
+### Earlier release — v0.9.20.63
 
 Improved background account and update checks, worker cleanup and application shutdown to address unexpected crashes. Added local crash diagnostics to assist troubleshooting.
 
 ### Earlier release — v0.9.20.60
 
-v0.9.20.60 fixed several problems with **notifications and Friends**. Notifications now adjust to longer messages, and an older notification timer no longer cuts short a newer message. Accepted friends can trigger an online alert when they have enabled online visibility, while incoming friend requests appear automatically without a manual refresh. Signed-in Companion clients check their Friends information roughly every **15 seconds**.
+v0.9.20.60 fixed several problems with **notifications and Friends**. Notifications now adjust to longer messages, and an older notification timer no longer cuts short a newer message. Accepted friends can trigger an online alert when they have enabled online visibility, while incoming friend requests appear automatically without a manual refresh. At the time of v0.9.20.60, signed-in clients checked Friends information roughly every **15 seconds**; v0.9.20.65 reduces background polling.
 
 **Friends on the same server** are now grouped automatically under **Map & overlays → Party & phone**, without requiring a Party code. Friends' map positions can also appear on the desktop map or Second Screen, but **both people must explicitly enable server and live location sharing**, and neither may use Invisible Mode. Location sharing is **off by default**; only recent, verified live-game positions are eligible. The existing manual Party system remains available.
 
