@@ -36,6 +36,10 @@ Dinosaur Profiles can show full-growth ETA when enough growth data is available.
 
 These are estimates based on observed growth rate, not guaranteed game timers. Diet, buffs, game updates, server rules or other gameplay factors can change actual growth speed.
 
+## Full growth and aging — Evrima 0.22.198
+
+Companion now displays reference guidance for the updated growth rules: adulthood and the Prime eligibility cutoff at 75%, and full growth at 100%. Entombing and the fourth mutation for eligible Prime dinosaurs become available at full growth. Prime adults hold their full-grown stats for 30% of the default growth duration, then decay over 35%; standard adults hold for 25% and decay over 25%. Infertility begins after full decay. Where default growth duration is available, Companion displays estimated aging windows. These are reference estimates, not detection of actual age or Prime status.
+
 ## Per-life tracking
 
 Prime progress is tied to the current dinosaur life. Companion can preserve the run across normal application restarts, while lifecycle handling prevents a dead or departed dinosaur from remaining as the active Prime run.
