@@ -4,7 +4,7 @@
 
 ## What is Evrima Companion?
 
-**Evrima Companion** is an unofficial Windows companion app for **The Isle: Evrima**. It combines a server browser, live map tools, Survival Vitals, Prime Tracker, growth ETA estimates, a Dinosaur Guide, Party/Friends tracking, dinosaur profiles and a phone/tablet Second Screen.
+**Evrima Companion** is an unofficial Windows companion app for **The Isle: Evrima**. It combines a server browser, live map tools, Survival Vitals, Prime Tracker, growth ETA estimates, a Dinosaur Guide, Party/Friends tracking, Messages, dinosaur profiles and a phone/tablet Second Screen.
 
 It is a fan-made project and is not affiliated with, sponsored by or endorsed by Afterthought LLC or the developers/publishers of The Isle.
 
@@ -14,7 +14,7 @@ Yes. Evrima Companion is proprietary freeware for personal, non-commercial use.
 
 ## Does Evrima Companion have a live map?
 
-Yes. Companion integrates a desktop Vulnona map overlay and can feed it the current live Asset Location. Manual coordinates remain available as a fallback. The current Stable location path does **not** depend on OCR.
+Yes. Companion integrates a desktop Vulnona map overlay and can feed it the current live Asset Location. Manual coordinates remain available as a fallback. The current Stable location path does **not** depend on OCR. There is also a separate offline survey map for 0.22.198; it is not a replacement for live tracking and does not yet include every building, road or landmark.
 
 ## Does Evrima Companion track dinosaur growth?
 
@@ -37,6 +37,10 @@ Prime Tracker follows Prime-related progress during the current dinosaur life. I
 ## Does Evrima Companion work with friends?
 
 Yes. **Party / Friends** lets players join a Party code and optionally share live map positions, individual trails, markers, shared pins and selected Survival Vitals data. It also supports navigation to Party members, optional separation warnings and persistent Party state across Companion restarts until the player deliberately leaves or disbands.
+
+## Can I message friends in Companion?
+
+The **Messages** page in v0.9.20.65 provides direct and group conversations, and shared channels when enabled for your account. An accepted Companion friendship is required to start a direct conversation; the recipient must have registered a chat device. The chat service is separate from optional telemetry. See [Messages](MESSAGES.md) for controls and privacy details.
 
 ## Do I need a Companion account?
 
@@ -82,11 +86,28 @@ No. The temporary public tester/bootstrap package contains its own private build
 
 Use the official [GitHub Releases](https://github.com/PwNz-Noobinator/evrima-companion/releases) page. The current public GitHub package is the **v0.9.20.40 bootstrap**.
 
-After the first launch, go to **Updates → Check for updates** and install the newest Stable version before testing. The current Stable version is **v0.9.20.64**.
+After the first launch, go to **Updates → Check for updates** and install the newest Stable version before testing. The current Stable version is **v0.9.20.65**.
+
+## What changed in v0.9.20.65?
+
+**v0.9.20.65 is available through Companion's built-in Stable update channel.**
+
+This release updates Companion for The Isle: Evrima **0.22.198**, adds the Messages interface and makes background refreshes more efficient.
+
+- Added **Baryonyx** to the playable roster and Dinosaur Guide. Unverified species statistics are shown as unknown.
+- Updated Prime Tracker's guidance for adulthood at 75% growth, full growth at 100%, entombing, the fourth Prime mutation and post-growth aging. Aging guidance is an estimate, not a live age or Prime-status measurement.
+- Added the separate offline **0.22.198 survey map** under **Map & overlays**. It provides measured terrain and reference layers; roads, buildings and some landmarks remain incomplete. The existing live map remains available.
+- Added a **Messages** page with direct and group conversations, available shared chat channels, replies, edits, reactions, typing indicators, read receipts and message reporting. Messaging requires sign-in and is subject to service availability and account eligibility.
+- Improved conversation reopening with protected local direct/group history, faster local reaction feedback and background synchronisation. The chat service remains authoritative.
+- Reduced unnecessary background network requests for account, Friends, update, announcement and bug-report refreshes while retaining automatic updates and privacy controls.
+
+**Prime Tracker notice:** Migration, mass migration and patrol tracking may still be inaccurate until matching Vulnona zone data is available. Live location tracking, Survival Vitals and growth estimates remain subject to the existing local-data limitations.
+
+Approved Beta testers can receive eligible private updates. The existing Friends, Party and map-sharing features remain available.
 
 ## What changed in v0.9.20.64?
 
-**v0.9.20.64 is available through Companion's built-in Stable update channel.**
+v0.9.20.64 introduced the following account and stability improvements, retained in v0.9.20.65.
 
 This release brings together the compatibility improvements and stability fixes from the recent development builds.
 
@@ -108,7 +129,7 @@ Background account and update checks, worker cleanup and shutdown handling were 
 
 ## What changed in v0.9.20.60?
 
-v0.9.20.60 improves notifications and the Friends system. Notification boxes expand to fit their text; friend online notifications now appear for accepted friends who share online presence; and incoming friend requests update without needing to press **Refresh**. Signed-in Companion checks Friends status approximately every 15 seconds.
+v0.9.20.60 improves notifications and the Friends system. Notification boxes expand to fit their text; friend online notifications now appear for accepted friends who share online presence; and incoming friend requests update without needing to press **Refresh**. At the time of v0.9.20.60, signed-in Companion checked Friends status approximately every 15 seconds; v0.9.20.65 reduces background polling.
 
 Accepted friends playing on the same server are grouped automatically under **Map & overlays → Party & phone**. This does not require a Party code. To see each other's live map markers, **both players must enable server sharing and live map-position sharing** in Friends, and neither may be Invisible. Map sharing is **off by default**, and only recent, verified live-game coordinates are eligible. The existing manual Party system remains separate.
 
