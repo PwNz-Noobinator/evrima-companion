@@ -31,6 +31,10 @@ The map can remain open after The Isle exits rather than being forcibly tied to 
 
 Companion targets the current supported Gateway map branch and checks the map runtime state when opening or handing off locations. Prime Tracker can also refresh its known zone geometry from VulnonaMAP data.
 
+## Offline Gateway survey map — 0.22.198
+
+Open **Map & overlays → 0.22.198 survey map** to view the bundled, offline measured map independently of the desktop live overlay. It supports zoom, search, coordinates and selectable reference layers. It is original measured reference cartography, not a full recreation of the game terrain. Roads, buildings and some landmarks are incomplete, and the map is not a live tracking map. Continue using **Open map** for the existing live map.
+
 ## OCR status
 
 OCR remains implemented as a development fallback, but it is currently **disabled and locked off** in Stable. Companion's working live location path no longer depends on OCR, so map location updates and Prime tracking can function without it.
