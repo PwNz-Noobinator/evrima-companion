@@ -3,7 +3,7 @@
 Evrima Companion is currently using a temporary public-testing installation method while the normal digitally signed Windows installer is being prepared.
 
 > [!IMPORTANT]
-> The GitHub package is the **v0.9.20.40 bootstrap**. After the first launch, use **Updates → Check for updates** and install the newest Stable version before testing. The current Stable version is **v0.9.20.64**.
+> The GitHub package is the **v0.9.20.40 bootstrap**. After the first launch, use **Updates → Check for updates** and install the newest Stable version before testing. The current Stable version is **v0.9.20.65**.
 
 ## What you download
 
@@ -29,7 +29,9 @@ The large GitHub ZIP is only the temporary initial installation route. Normal Co
 
 The v0.9.20.40 bootstrap predates newer required-update behaviour. Its first update may therefore appear as a normal update rather than blocking use. **Accept the update to the newest Stable release.**
 
-The current Stable release, **v0.9.20.64**, combines recent compatibility and stability improvements, separate Account and Friends pages, automatic account updates, improved recovery and private account-data downloads. Approved Beta testers can receive eligible account-targeted updates.
+The current Stable release, **v0.9.20.65**, adds support for Baryonyx and updated Prime/aging guidance for Evrima 0.22.198, a separate offline Gateway survey map, the Messages interface (subject to account eligibility), protected local direct/group history and more efficient background refreshes. Approved Beta testers can receive eligible account-targeted updates.
+
+The release retains the account, recovery, privacy and stability improvements from v0.9.20.64.
 
 The v0.9.20.63 stability fixes are included.
 
