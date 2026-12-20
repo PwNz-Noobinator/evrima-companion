@@ -18,6 +18,10 @@ Live map markers are a separate, optional feature. Under **Friends**, both playe
 
 The account-based Friends system does **not** share technical diagnostics and does not automatically turn on Party-code sharing. The manual **Party** system below remains available for trails, shared pins and selected vitals.
 
+## Messages
+
+Stable v0.9.20.65 includes a separate Messages page for direct and group conversations and shared channels when enabled for your account. A chat group is not the same as a live map Party. See [Messages](MESSAGES.md) for messaging controls and [Privacy](../PRIVACY.md) for data use.
+
 ## Party codes
 
 A player can create a Party code and give it to friends, or join somebody else's Party code from Companion.
