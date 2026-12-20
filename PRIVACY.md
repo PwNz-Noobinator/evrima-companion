@@ -2,7 +2,7 @@
 
 Evrima Companion is designed to keep normal game, OCR and map processing local wherever practical. The project does not sell user data.
 
-The public GitHub bootstrap is currently **v0.9.20.40**. Installed testers receive newer application versions through the Supabase Stable update channel.
+The public GitHub bootstrap is currently **v0.9.20.40**. Installed testers receive newer application versions through the Supabase Stable update channel. This notice covers Stable **v0.9.20.65**.
 
 ## Data that normally stays on the user's PC
 
@@ -14,6 +14,7 @@ The public GitHub bootstrap is currently **v0.9.20.40**. Installed testers recei
 - Dinosaur Guide cached reference data, including its bundled/offline reference snapshot and refreshed cache.
 - Bug-report reply ownership keys. The backend stores only a hash of each reply key.
 - Second Screen pairing information and PC-to-phone map state. Second Screen is served directly across the user's local network and is not routed through a Companion cloud relay.
+- Protected direct/group chat history and chat device keys, described below.
 - The current random telemetry installation UUID and any one-time previous-installation UUID retained locally for telemetry identity migration.
 
 ## Local backup/restore — v0.9.20.49+
@@ -138,6 +139,18 @@ A limited-purpose signed reset-notice receipt can be retained alongside the encr
 
 Signed-in users can submit a data access enquiry through **Privacy & Data**. A developer-prepared private JSON snapshot is associated with the requesting account and enquiry. Use **Download account data** within 30 days. Expired snapshots are removed by a daily cleanup job. Automated exports exclude credentials, recovery secrets, session tokens, internal moderation notes, raw diagnostic payloads and potentially shared or pre-link telemetry. Additional data and redactions may require manual review. Downloaded copies remain on your device until you remove them.
 
+## Messages — v0.9.20.65
+
+The Messages page uses the authenticated Companion account and a chat service hosted on Cloudflare. Account and conversation access are checked independently of optional telemetry. Messaging and individual channels are subject to service availability and account eligibility.
+
+The chat service processes message/conversation identifiers, sender and participant information, timestamps, edits, reactions and delivery/read or typing status where applicable, along with the content needed to provide the selected channel. Public/shared channels are not private encrypted conversations; messages in those channels can be seen by authorised channel participants and processed by the chat service.
+
+Direct and group message bodies are encrypted for registered recipient devices. Device public keys and necessary conversation metadata are handled by the service; private keys are kept on the device. First-contact device trust relies on the authenticated device directory, so users should independently confirm changed keys where prompted. Encryption does not prevent a recipient from copying, reporting or sharing received messages. A report can disclose the selected private message content as evidence for moderation; shared-channel messages and reports may also be reviewed for safety. Reports, evidence, restrictions and appeals are processed to operate the service and enforce chat rules.
+
+To make conversations reopen faster, direct/group history, reactions and delivery/read state can be cached locally per account using Windows DPAPI. The local cache is bounded to 40 conversations, 250 messages per conversation, 8 MiB and messages up to 90 days old. Shared public, server and Party chat history is not persisted by this local cache. The service retains conversation history according to its server-side retention controls; local copies are reconciled with server access, deletions and moderation when synchronising. Local cache limits are not a statement of server-side retention periods. Existing copies or screenshots made by other users cannot be recalled by deleting a message.
+
+Typing indicators, read receipts and notification preferences can be controlled in Messages. Chat content is not part of optional technical telemetry. Use the in-app privacy enquiry for access or deletion requests relating to chat; moderation evidence and other users' rights may affect what can be provided or removed. Cloudflare and Supabase may process ordinary service/network metadata for operation and security.
+
 ## Updates
 
 ### GitHub
@@ -177,7 +190,7 @@ If the user explicitly installs or updates PresentMon through Companion, it is d
 
 ## Third-party privacy terms
 
-GitHub, Supabase, VulnonaMAP, Evrima Quick Guide, Epic Online Services and other third-party services operate under their own privacy terms. Evrima Companion cannot control the independent logging or retention practices of those services.
+GitHub, Supabase, Cloudflare, VulnonaMAP, Evrima Quick Guide, Epic Online Services and other third-party services operate under their own privacy terms. Evrima Companion cannot control the independent logging or retention practices of those services.
 
 ## Retention and privacy requests
 
@@ -189,7 +202,7 @@ To request access to or deletion of a bug report you submitted, use **Report Bug
 
 For legacy bug reports and optional telemetry records that have not been linked to a Companion account, the project may be unable to establish ownership unless the requester supplies the relevant report reference or other verification information.
 
-External providers such as Supabase and GitHub may process normal service/network logs under their own terms and retention policies, including processing in countries outside the user's own country.
+External providers such as Supabase, Cloudflare and GitHub may process normal service/network logs under their own terms and retention policies, including processing in countries outside the user's own country.
 
 ## Changes
 
