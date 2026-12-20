@@ -2,6 +2,17 @@
 
 This changelog covers player-visible changes made during public testing. Internal development, QA and release-tooling changes are omitted unless they directly affect users.
 
+## v0.9.20.65 — Stable — 20 December 2026
+
+- Added Baryonyx to the playable roster and Dinosaur Guide for Evrima 0.22.198. Unverified statistics remain unknown.
+- Updated Prime Tracker guidance for 75% adulthood, 100% full growth and the updated Prime, entomb and aging rules. Aging estimates are reference-only.
+- Added an offline Gateway survey map; the existing live map remains available.
+- Added the Messages interface for direct/group conversations and available shared channels, with reactions, replies, edits, typing indicators, read receipts, reporting and moderation notices. Access depends on account eligibility and service availability.
+- Added protected local direct/group conversation history for faster reopening and background reconciliation, and responsive reaction feedback.
+- Reduced unnecessary background network requests for account, Friends, private updates, announcements and bug-report refreshes, retaining automatic refresh and sharing controls.
+
+**Known limitations:** The survey map is not a complete depiction of roads, buildings or all landmarks. Migration, mass migration and patrol tracking may remain inaccurate until matching Vulnona zone data is available. Messaging requires service access; the release does not make every channel available to every account.
+
 ## v0.9.20.64 — Stable — 24 November 2026
 
 - Split account management and Friends into dedicated pages.
