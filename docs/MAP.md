@@ -10,7 +10,16 @@ From v0.9.20.59, open **Map & overlays** from the sidebar. Its **Map controls**,
 
 Companion can take the player's live Asset Location and hand it directly to the map without relying on OCR. The same verified location path is also used by Prime Tracker so map movement and Prime-zone detection stay in sync.
 
-Manual coordinates remain available as a fallback.
+Manual coordinates and standard tracking remain available as fallbacks.
+
+## Enhanced Location Tracking — v0.9.20.66
+
+1. Open **Map & overlays → Map controls** and find **Enhanced Location Tracking**.
+2. Choose **Enable automatic tracking** and review the one-time logging notice. If The Isle is already open and logging has not been prepared, the Companion will prepare it after the game closes.
+3. Once configured, open The Isle and Companion in either order. Fresh movements in confirmed official, unofficial or private Gateway sessions update the existing Vulnona marker, Prime Tracker and enabled sharing features.
+4. To stop, choose **Disable / restore** and close The Isle to allow configuration restoration if necessary.
+
+The setting remains active between gaming sessions and can create larger local game logs. If The Isle rewrites its configuration while the Companion is closed, open Companion once with the game closed to prepare tracking again. Standard tracking remains available if no fresh enhanced data is received; developer approval for public-server use has not been established.
 
 ## Desktop map overlay
 
@@ -25,15 +34,11 @@ The desktop map supports:
 - lock/unlock behaviour
 - reopening the map after it is closed
 
-The map can remain open after The Isle exits rather than being forcibly tied to the game process lifecycle.
+Automatically opened overlays hide when the game exits. Enhanced live positions are cleared on disconnect; the quick bar and automatic map are shown only when live gameplay is detected. Manual map exploration remains available.
 
 ## Vulnona Gateway branch
 
 Companion targets the current supported Gateway map branch and checks the map runtime state when opening or handing off locations. Prime Tracker can also refresh its known zone geometry from VulnonaMAP data.
-
-## Offline Gateway survey map — 0.22.198
-
-Open **Map & overlays → 0.22.198 survey map** to view the bundled, offline measured map independently of the desktop live overlay. It supports zoom, search, coordinates and selectable reference layers. It is original measured reference cartography, not a full recreation of the game terrain. Roads, buildings and some landmarks are incomplete, and the map is not a live tracking map. Continue using **Open map** for the existing live map.
 
 ## OCR status
 

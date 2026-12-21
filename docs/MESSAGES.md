@@ -2,7 +2,7 @@
 
 [Back to main README](../README.md)
 
-The Messages page is included in Stable v0.9.20.65. You need a signed-in Companion account. Available conversations and channels depend on account eligibility and the chat service being enabled.
+The Messages page was introduced in Stable v0.9.20.65. You need a signed-in Companion account. Available conversations and channels depend on account eligibility and the chat service being enabled.
 
 ## Conversations
 

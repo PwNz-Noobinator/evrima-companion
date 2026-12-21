@@ -3,7 +3,7 @@
 This package is the temporary public bootstrap for Evrima Companion.
 
 > [!IMPORTANT]
-> **v0.9.20.40 is not the current Stable Companion.** After the first launch, go to **Updates → Check for updates** and install the newest Stable version before testing. Current Stable: **v0.9.20.65**.
+> **v0.9.20.40 is not the current Stable Companion.** After the first launch, go to **Updates → Check for updates** and install the newest Stable version before testing. Current Stable: **v0.9.20.66**.
 
 ## Install
 
@@ -25,7 +25,7 @@ Current Stable builds include:
 - Official and Unofficial Evrima server browser.
 - Saved dinosaur profiles.
 - Dinosaur Guide with quick-reference diet, growth and species information plus offline reference data.
-- Live desktop Gateway map and waypoints, plus a separate offline survey map.
+- Live desktop Vulnona Gateway map, optional enhanced tracking and waypoints.
 - Survival Vitals HUD for Health, Growth, Food and Water.
 - Prime Tracker with zone progress and growth ETA.
 - Persistent Dinosaur Life Memory, active playtime, life history and last-known state/location recovery.
@@ -44,15 +44,25 @@ Current Stable builds include:
 
 OCR is currently disabled in Stable because current map/location and Prime functionality uses the working non-OCR live location path.
 
-## Current Stable — v0.9.20.65
+## Current Stable — v0.9.20.66
 
-**v0.9.20.65 is available through Companion's built-in Stable update channel.**
+**v0.9.20.66 is available through Companion's built-in Stable update channel.**
+
+- Added optional **Enhanced Location Tracking**. Enable it once in **Map & overlays → Map controls**; the preference is remembered between sessions. After initial setup, Companion can attach to an already-running game.
+- Uses fresh own-player movement data from the local game log in confirmed Gateway sessions, including official, unofficial and private servers where compatible logging is available. The existing Vulnona map, Prime Tracker and enabled location-sharing features receive the same calibrated position.
+- Fixed map and Quick Bar lifecycle: clear live tracking on disconnect and hide automatic overlays when the game closes. Manual map use remains available.
+- Logging remains enabled between sessions. **Disable / restore** removes the Companion-owned setting once the game is closed. Update and uninstall flows protect the configuration and its verified backup.
+- Removed the experimental offline survey map from the release; the existing Vulnona map remains the live map.
+
+**Notes:** Enhanced tracking is opt-in and does not require OCR. Verbose game logs can grow and may affect performance. If The Isle rewrites the configuration while Companion is closed, open Companion with the game closed once to prepare logging again. Standard tracking remains available if enhanced samples are unavailable. Public-server developer approval has not been established. Prime-zone accuracy still depends on matching Vulnona zone data.
+
+### Previous release — v0.9.20.65
 
 This release updates Companion for The Isle: Evrima **0.22.198**, adds the Messages interface and makes background refreshes more efficient.
 
 - Added **Baryonyx** to the playable roster and Dinosaur Guide. Unverified species statistics are shown as unknown.
 - Updated Prime Tracker's guidance for adulthood at 75% growth, full growth at 100%, entombing, the fourth Prime mutation and post-growth aging. Aging guidance is an estimate, not a live age or Prime-status measurement.
-- Added the separate offline **0.22.198 survey map** under **Map & overlays**. It provides measured terrain and reference layers; roads, buildings and some landmarks remain incomplete. The existing live map remains available.
+- Introduced an experimental offline survey map in v0.9.20.65; it is no longer included from v0.9.20.66.
 - Added a **Messages** page with direct and group conversations, available shared chat channels, replies, edits, reactions, typing indicators, read receipts and message reporting. Messaging requires sign-in and is subject to service availability and account eligibility.
 - Improved conversation reopening with protected local direct/group history, faster local reaction feedback and background synchronisation. The chat service remains authoritative.
 - Reduced unnecessary background network requests for account, Friends, update, announcement and bug-report refreshes while retaining automatic updates and privacy controls.

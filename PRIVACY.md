@@ -2,7 +2,7 @@
 
 Evrima Companion is designed to keep normal game, OCR and map processing local wherever practical. The project does not sell user data.
 
-The public GitHub bootstrap is currently **v0.9.20.40**. Installed testers receive newer application versions through the Supabase Stable update channel. This notice covers Stable **v0.9.20.65**.
+The public GitHub bootstrap is currently **v0.9.20.40**. Installed testers receive newer application versions through the Supabase Stable update channel. This notice covers Stable **v0.9.20.66**.
 
 ## Data that normally stays on the user's PC
 
@@ -16,6 +16,14 @@ The public GitHub bootstrap is currently **v0.9.20.40**. Installed testers recei
 - Second Screen pairing information and PC-to-phone map state. Second Screen is served directly across the user's local network and is not routed through a Companion cloud relay.
 - Protected direct/group chat history and chat device keys, described below.
 - The current random telemetry installation UUID and any one-time previous-installation UUID retained locally for telemetry identity migration.
+
+## Optional enhanced location tracking — v0.9.20.66
+
+Enhanced tracking is **off by default**. Choosing **Enable automatic tracking** gives explicit consent for Companion to configure persistent verbose movement logging in the game's `Engine.ini`. The preference, verified configuration backup and restoration journal stay on the user's computer. The game may produce larger local logs and performance may be affected; logging remains enabled even when Companion is closed.
+
+Companion reads bounded samples of the local client's own-player movement log for confirmed Gateway sessions. Fresh live positions feed the existing Vulnona map, Prime Tracker and local life/history features. The existing Party, Friends and Second Screen controls still govern any intentional sharing; enabling enhanced tracking does not enable location sharing or telemetry. Enhanced samples do not generate per-sample telemetry. Historical log movement is not replayed as current locations.
+
+Choose **Disable / restore** to stop enhanced tracking and remove its owned logging configuration once the game is closed. The configuration backup protects recovery, and update/uninstall flows restore owned changes before removing or replacing Companion. If the game rewrites the setting while Companion is closed, the Companion can prepare it again with the game closed. Existing game logs are not deleted by restoring the logging setting. Standard tracking remains available when the enhanced data is unavailable.
 
 ## Local backup/restore — v0.9.20.49+
 

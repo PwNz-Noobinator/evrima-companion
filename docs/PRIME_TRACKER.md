@@ -15,7 +15,7 @@ Prime Tracker can automatically record visits to known:
 - Mass Migration zones
 - Patrol Zones
 
-The tracker checks movement between consecutive location samples rather than looking only at a single point. This helps detect a zone that was crossed between two readings.
+The tracker checks movement between consecutive location samples rather than looking only at a single point. This helps detect a zone that was crossed between two readings. From v0.9.20.66, enabling [Enhanced Location Tracking](MAP.md) provides fresh movement samples through this same location path; more frequent samples can help capture zone crossings but cannot correct outdated zone boundaries.
 
 Zone geometry is refreshed from VulnonaMAP when available, with a bundled Gateway snapshot used as a fallback. From v0.9.20.64, Companion discovers the provider's advertised Gateway map version and warns when older geometry is used.
 

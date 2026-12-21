@@ -20,7 +20,7 @@ The account-based Friends system does **not** share technical diagnostics and do
 
 ## Messages
 
-Stable v0.9.20.65 includes a separate Messages page for direct and group conversations and shared channels when enabled for your account. A chat group is not the same as a live map Party. See [Messages](MESSAGES.md) for messaging controls and [Privacy](../PRIVACY.md) for data use.
+Stable v0.9.20.65 introduced a separate Messages page for direct and group conversations and shared channels when enabled for your account. A chat group is not the same as a live map Party. See [Messages](MESSAGES.md) for messaging controls and [Privacy](../PRIVACY.md) for data use.
 
 ## Party codes
 
